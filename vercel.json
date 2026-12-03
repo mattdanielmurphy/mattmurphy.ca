@@ -58,6 +58,10 @@
 		{
 			"source": "/muzak-privacy",
 			"destination": "/muzak-privacy/index.html"
+		},
+		{
+			"source": "/slubminders-privacy",
+			"destination": "/slubminders-privacy/index.html"
 		}
 	],
 	"headers": [
