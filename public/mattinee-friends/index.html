@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mattinee for friends</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Familjen+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: light dark;
+    --bg: #f8f8f7; --text: #35322b; --muted: #686359; --rule: #d6d4d0; --accent: #1251b4; --mark: #e5eefb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1a1916; --text: #d7d5d1; --muted: #969187; --rule: #36322c; --accent: #6192e1; --mark: #001c5c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 "Atkinson Hyperlegible", system-ui, sans-serif; text-wrap: pretty; }
+  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1rem 5rem; }
+  h1, h2, h3 { font-family: "Familjen Grotesk", system-ui, sans-serif; line-height: 1.2; text-wrap: balance; letter-spacing: -0.01em; }
+  h1 { font-size: 2rem; margin: 0 0 0.5rem; }
+  h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent);
+    margin: 2.75rem 0 0.75rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.1rem; margin: 1.75rem 0 0.5rem; }
+  h1 + p { color: var(--muted); }
+  a { color: var(--accent); }
+  strong { font-weight: 700; }
+  ul, ol { padding-left: 1.25rem; }
+  li { margin: 0.4rem 0; }
+  li::marker { color: var(--accent); }
+  code { font-size: 0.9em; background: var(--mark); padding: 0.1em 0.3em; border-radius: 3px; }
+  pre { overflow-x: auto; background: var(--mark); padding: 0.75rem; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
+  table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+  th, td { border-bottom: 1px solid var(--rule); padding: 0.4rem 0.6rem; text-align: left; }
+</style>
+</head>
+<body>
+<main>
+<h1>Mattinee for&nbsp;friends</h1>
+<p>Matt&#39;s family server, shared with a few close friends. You&#39;ll need an Android phone or a Google TV, about 10 minutes, and the invite link Matt sends&nbsp;you.</p>
+<h2>1. Accept Matt&#39;s&nbsp;invite</h2>
+<ol>
+<li>Open the Tailscale link Matt sent&nbsp;you.</li>
+<li>Sign in with Google, Apple, Microsoft or GitHub. This makes your own free Tailscale&nbsp;account.</li>
+<li>Press <strong>Accept</strong>. Mattinee&#39;s server now shows in your account as <code>oracle-vps</code>. You can&#39;t reach anything else of Matt&#39;s, and he can&#39;t reach your devices.</li>
+</ol>
+<h2>2. Install&nbsp;Tailscale</h2>
+<ol>
+<li>Install <a href="https://play.google.com/store/apps/details?id=com.tailscale.ipn">Tailscale</a> from the Play Store, on the phone or TV.</li>
+<li>Sign in with the same account as step 1, then allow the connection&nbsp;request.</li>
+<li>Make sure it says&nbsp;<strong>Connected</strong>.</li>
+</ol>
+<h2>3. Install&nbsp;Mattinee</h2>
+<ul>
+<li><strong>Phone:</strong> open <a href="http://100.123.57.17:4747/tv/glass-phone.apk">http://100.123.57.17:4747/tv/glass-phone.apk</a> in Chrome. When Android asks, allow Chrome to install apps, then tap <strong>Install</strong>.</li>
+<li><strong>Google TV:</strong> install the <strong>Downloader</strong> app from the Play Store, enter <a href="http://100.123.57.17:4747/tv/glass-tv.apk">http://100.123.57.17:4747/tv/glass-tv.apk</a>, then allow Downloader to install apps.</li>
+</ul>
+<p>These links only open while Tailscale is&nbsp;connected.</p>
+<h2>4. Pick your&nbsp;name</h2>
+<p>Open Mattinee and pick your own name. You&#39;ll see Matt and yourself. Mattinee updates itself: when it offers an update, tap&nbsp;<strong>Update</strong>.</p>
+<h2>If something doesn&#39;t&nbsp;work</h2>
+<ul>
+<li><strong>&quot;Connecting to Tailscale…&quot;</strong>: open Tailscale and turn it on. Mattinee carries on by itself once it connects.</li>
+<li><strong>A video won&#39;t start</strong>: press Play again, or pick another copy. If it keeps happening, tell Matt the title.</li>
+</ul>
+
+</main>
+</body>
+</html>

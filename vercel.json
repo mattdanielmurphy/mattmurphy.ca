@@ -62,6 +62,10 @@
 		{
 			"source": "/slubminders-privacy",
 			"destination": "/slubminders-privacy/index.html"
+		},
+		{
+			"source": "/mattinee-friends",
+			"destination": "/mattinee-friends/index.html"
 		}
 	],
 	"headers": [
